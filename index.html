@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-landing">
+    <main class="page">
+    <header>
+        <div class="topbar">
+            <h1 class="title"> J-pop Recommand</h1>
+        </div>
+    </header>
+    <div class="controls" id="controls">
+  <label class="control">
+    <span class="control__label">장르</span>
+    <select id="genreSelect" class="control__select">
+      <option value="random">랜덤</option>
+      <option value="citypop">시티팝</option>
+      <option value="rock">록/밴드</option>
+      <option value="idol">아이돌</option>
+      <option value="anime">애니메이션</option>
+      <option value="vocaloid">보컬로이드</option>
+      <option value="hiphop">힙합/R&B</option>
+      <option value="electronic">일렉/댄스</option>
+      <option value="ballad">발라드</option>
+      <option value="indie">인디</option>
+    </select>
+  </label>
+
+  <label class="control">
+    <span class="control__label">무드</span>
+    <select id="moodSelect" class="control__select">
+      <option value="any">상관없음</option>
+      <option value="chill">잔잔/감성</option>
+      <option value="hype">신남/에너지</option>
+      <option value="dark">어두움/몽환</option>
+      <option value="romantic">로맨틱</option>
+      <option value="focus">집중/작업용</option>
+    </select>
+  </label>
+</div>
+
+        <div class="btn_wrap">
+        <button id="geminiBtn">Jpop Recommand!</button>
+    </div>
+    <div class="text_wrap">
+        <div id="artists" class="artists"></div>
+    </div>
+    
+
+</main>
+    <script type="module" src="geminiAPI.js"></script>
+</body>
+</html>
